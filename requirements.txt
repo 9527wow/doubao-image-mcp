@@ -1,0 +1,16 @@
+# MCP Server Dependencies
+# FastMCP - MCP SDK for Python
+mcp[cli]>=1.25.0
+
+# Volcengine SDK for Doubao API
+volcengine-python-sdk[ark]>=5.0.0
+
+# HTTP client for async operations
+httpx>=0.28.0
+
+# Image processing for optimization (optional but recommended)
+Pillow>=12.0.0
+
+# Additional dependencies
+pydantic>=2.12.0
+anyio>=4.6.0
