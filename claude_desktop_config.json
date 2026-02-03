@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "doubao-image": {
+      "command": "python",
+      "args": ["C:\Users\15579\doubao-image-mcp\server.py"],
+      "env": {
+        "VOLCENGINE_API_KEY": "9b80e24d-3d98-4ce6-a574-b697ce11689e"
+      }
+    }
+  }
+}
